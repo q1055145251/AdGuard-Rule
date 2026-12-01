@@ -1,4 +1,4 @@
-# Update time: 2026-11-30 14:16:23
+# Update time: 2026-12-01 09:05:22
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -7528,6 +7528,7 @@
 0.0.0.0 mabtech.fr
 0.0.0.0 dev101.hitbox.com
 0.0.0.0 celestia.es
+0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 mezmerband.com
 0.0.0.0 ehg-newegg.hitbox.com
 0.0.0.0 lagranderecr.fr
