@@ -1,4 +1,4 @@
-# Update time: 2026-12-10 10:25:09
+# Update time: 2026-12-11 13:18:54
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -5694,8 +5694,8 @@
 0.0.0.0 make-money.shengen.ru
 0.0.0.0 imgg-cdn.adskeeper.co.uk
 0.0.0.0 imp.adsmogo.com
-0.0.0.0 coin-hive.com
 0.0.0.0 www.theskinnyschool.com
+0.0.0.0 coin-hive.com
 0.0.0.0 hungfei.com
 0.0.0.0 i.casalemedia.com
 0.0.0.0 laptopmag.122.2o7.net
@@ -6994,8 +6994,8 @@
 0.0.0.0 kweiqox.beauty
 0.0.0.0 preventadmission.com
 0.0.0.0 inmobi-match.dotomi.com
-0.0.0.0 miner.pr0gramm.com
 0.0.0.0 adserver9.contextad.com
+0.0.0.0 miner.pr0gramm.com
 0.0.0.0 doors.co.kr
 0.0.0.0 aax-us-east.amazon-adsystem.com
 0.0.0.0 www.tvccpt.com
@@ -7527,6 +7527,7 @@
 0.0.0.0 counter45.bravenet.com
 0.0.0.0 mabtech.fr
 0.0.0.0 dev101.hitbox.com
+0.0.0.0 millida.net/
 0.0.0.0 celestia.es
 0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 mezmerband.com
@@ -8590,9 +8591,9 @@
 0.0.0.0 www.novelsys.co
 0.0.0.0 c.statcounter.com
 0.0.0.0 clickauditor.net
-0.0.0.0 ws06.crypto-loot.com
 0.0.0.0 directleads.com
 0.0.0.0 prjcq.com
+0.0.0.0 ws06.crypto-loot.com
 0.0.0.0 blackwhitebags.com
 0.0.0.0 berlinprotocols.shop
 0.0.0.0 ertopcu.com
@@ -10273,8 +10274,8 @@
 0.0.0.0 delivery.adnuntius.com
 0.0.0.0 scnet.tv
 0.0.0.0 vinoscout.fr
-0.0.0.0 ws24.crypto-loot.com
 0.0.0.0 w19.hitbox.com
+0.0.0.0 ws24.crypto-loot.com
 0.0.0.0 mdwardmore.112.2o7.net
 0.0.0.0 smetrics.att.com
 0.0.0.0 stats1.corusradio.com
@@ -13037,9 +13038,9 @@
 0.0.0.0 go.bb007.bbelements.com
 0.0.0.0 praktijkewalts.info
 0.0.0.0 sweetsforfree.com
-0.0.0.0 ws50.crypto-loot.com
 0.0.0.0 blogads.com
 0.0.0.0 mediation.adnxs.com
+0.0.0.0 ws50.crypto-loot.com
 0.0.0.0 hi.5.p2l.info
 0.0.0.0 ws01.do.nu
 0.0.0.0 mailtrack.me
@@ -14745,8 +14746,8 @@
 0.0.0.0 logv14.xiti.com
 0.0.0.0 cgirm.greatfallstribune.com
 0.0.0.0 ads.examiner.net
-0.0.0.0 ws23.crypto-loot.com
 0.0.0.0 femaleviagra.findmenow.info
+0.0.0.0 ws23.crypto-loot.com
 0.0.0.0 convnjmp.basebanner.com
 0.0.0.0 askubal.fr
 0.0.0.0 ads.bbcworld.com
