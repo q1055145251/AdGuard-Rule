@@ -1,4 +1,4 @@
-# Update time: 2026-12-22 13:38:04
+# Update time: 2026-12-23 02:46:00
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -6522,6 +6522,7 @@
 0.0.0.0 www.monetizemore.com
 0.0.0.0 crrect.sa.com
 0.0.0.0 directoffers.go2cloud.org
+0.0.0.0 millida.net
 0.0.0.0 forex-news.hut1.ru
 0.0.0.0 nguyennghi.info
 0.0.0.0 analytics-static.ugc.bazaarvoice.com
@@ -7527,7 +7528,6 @@
 0.0.0.0 counter45.bravenet.com
 0.0.0.0 mabtech.fr
 0.0.0.0 dev101.hitbox.com
-0.0.0.0 millida.net/
 0.0.0.0 celestia.es
 0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 mezmerband.com
