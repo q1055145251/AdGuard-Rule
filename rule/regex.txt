@@ -1,4 +1,4 @@
-# Update time: 2027-01-02 03:27:49
+# Update time: 2027-01-02 12:54:22
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -76,10 +76,9 @@
 ||saxs.sina.
 ||adsame.
 ||onetrust.
+||entry-verifed-cdn.
 ||imgpfx.arenavision.
 ||player-feedback*.glomex.*^
-||entry-verifed-cdn.
-||us.*.qwadro.com^
 ||da.hornbach.*^
 ||dm-*.toutiao.com^
 ||adsystem*.*^
@@ -133,6 +132,7 @@
 ||qchannel*.cn^
 ||tracker*.qcloud.com^
 ||adwords*.*^
+||us.*.qwadro.com^
 ||pangolin-sdk-toutiao*.com^
 ||collector-*.luigisbox.com^
 ||ping*.qq.com^
@@ -282,24 +282,6 @@
 ||gads*z.com^
 ||union*.365inews.com^
 ||analytics.*.sky.com^
-||reachableads-av.*.amazonaws.com^
-||ads*.opensubtitles.org^
-rgmechanicsgames.com*VPN.exe
-||23.109.82.
-||ad-host-backup-*.aliyuncs.com^
-||fapnado.*.php|
-||itechpost.com*adbk
-||rgfftupf.
-@@||cdn*.porn300.com^
-||gamenguide.com*adbk
-||counter*.stat.ovh^
-||158.247.208.
-||ads.livetv*.me^
-||142.91.159.
-|167.206.10.148^
-||23.109.87.
-||fxhpaoxqyajvmdg.
-Banner468x60
 analytics-*.aasaam.com
 ||an.yandex.
 ||gtmdev.jabra.
@@ -697,3 +679,21 @@ analytics-*.aasaam.com
 ||collector*.ex.co^
 ||touch.yesim.
 ||v*.sitecounter.site^
+||reachableads-av.*.amazonaws.com^
+||ads*.opensubtitles.org^
+rgmechanicsgames.com*VPN.exe
+||23.109.82.
+||ad-host-backup-*.aliyuncs.com^
+||fapnado.*.php|
+||itechpost.com*adbk
+||rgfftupf.
+@@||cdn*.porn300.com^
+||gamenguide.com*adbk
+||counter*.stat.ovh^
+||158.247.208.
+||ads.livetv*.me^
+||142.91.159.
+|167.206.10.148^
+||23.109.87.
+||fxhpaoxqyajvmdg.
+Banner468x60
